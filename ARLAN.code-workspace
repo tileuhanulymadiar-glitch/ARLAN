@@ -1,0 +1,50 @@
+{
+  "folders": [
+    { "name": "ARLAN", "path": "." }
+  ],
+  "settings": {
+    "files.exclude": { "**/node_modules": true, "**/dist": true },
+    "workbench.startupEditor": "none"
+  },
+  "tasks": {
+    "version": "2.0.0",
+    "tasks": [
+      {
+        "label": "ARLAN · установить зависимости",
+        "type": "process",
+        "command": "npm",
+        "windows": { "command": "npm.cmd" },
+        "args": ["ci"],
+        "options": { "cwd": "${workspaceFolder}" },
+        "problemMatcher": []
+      },
+      {
+        "label": "ARLAN · собрать",
+        "type": "npm",
+        "script": "build",
+        "group": { "kind": "build", "isDefault": true },
+        "problemMatcher": []
+      }
+    ]
+  },
+  "launch": {
+    "version": "0.2.0",
+    "configurations": [
+      {
+        "name": "ARLAN · первый запуск",
+        "type": "node-terminal",
+        "request": "launch",
+        "preLaunchTask": "ARLAN · установить зависимости",
+        "command": "npm run dev -- --open",
+        "cwd": "${workspaceFolder}"
+      },
+      {
+        "name": "ARLAN · запуск без переустановки",
+        "type": "node-terminal",
+        "request": "launch",
+        "command": "npm run dev -- --open",
+        "cwd": "${workspaceFolder}"
+      }
+    ]
+  }
+}
