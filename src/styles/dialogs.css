@@ -1,0 +1,99 @@
+dialog {
+  border: 0;
+  padding: 0;
+  color: inherit;
+  max-height: 93svh;
+  max-width: 95vw;
+  overscroll-behavior: contain;
+}
+dialog[open] {
+  animation: appear 0.25s;
+}
+dialog::backdrop {
+  background: #0a101770;
+  backdrop-filter: blur(4px);
+}
+.dialogBody {
+  padding: 36px;
+  position: relative;
+}
+.close {
+  position: absolute;
+  right: 14px;
+  top: 14px;
+  z-index: 2;
+  background: white;
+  width: 38px;
+  border-radius: 50%;
+}
+dialog.search,
+dialog.menu {
+  height: 100svh;
+  max-height: 100svh;
+  margin: 0 0 0 auto;
+  width: min(490px, 100vw);
+}
+dialog.menu {
+  margin: 0 auto 0 0;
+  width: min(395px, 93vw);
+}
+dialog.quick {
+  width: 925px;
+}
+dialog.quick .dialogBody {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 4%;
+}
+dialog.quick .productInfo {
+  padding: 22px 0 0;
+}
+dialog.quick h1 {
+  font-size: 36px;
+}
+dialog.zoom {
+  width: min(860px, 94vw);
+  max-height: 94svh;
+  overflow: auto;
+}
+.zoom .dialogBody {
+  padding: 0;
+}
+.zoom img {
+  object-fit: contain;
+  max-height: 94svh;
+}
+.alerts {
+  position: fixed;
+  bottom: 26px;
+  left: 0;
+  right: 0;
+  z-index: 30;
+  pointer-events: none;
+  display: flex;
+  justify-content: center;
+}
+.toast {
+  background: var(--ink);
+  color: white;
+  padding: 16px 20px;
+  box-shadow: 0 4px 20px #0003;
+  gap: 12px;
+  font-size: 14px;
+  max-width: 94vw;
+  animation: appear 0.3s;
+  pointer-events: auto;
+  border-radius: 3px;
+}
+.toast a {
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  margin-left: 12px;
+}
+.toast button {
+  margin-left: 8px;
+}

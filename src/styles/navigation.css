@@ -1,0 +1,143 @@
+/* Navigation */
+header {
+  background: linear-gradient(115deg, #f3f8fc, #e1edf6);
+  position: relative;
+  z-index: 5;
+  border-bottom: 1px solid #1111;
+}
+header:has(+ .hero) {
+  border-bottom: 0;
+}
+.top {
+  height: var(--bar);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+.logo {
+  width: clamp(151px, 11.7vw, 220px);
+}
+.top > a {
+  justify-self: start;
+}
+nav,
+.icons,
+.dropWrap,
+nav > div > button,
+nav > a {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+nav {
+  gap: clamp(23px, 2.6vw, 52px);
+  font-size: 14px;
+  font-weight: 550;
+  letter-spacing: -0.02em;
+}
+nav > a,
+nav > div > button {
+  position: relative;
+  gap: 6px;
+  letter-spacing: inherit;
+}
+nav > a:after,
+nav > div > button:after {
+  content: '';
+  position: absolute;
+  bottom: calc(50% - 16px);
+  left: 0;
+  width: 0;
+  background: var(--ink);
+  height: 1.5px;
+  transition: width 0.24s;
+}
+nav > a:hover:after,
+nav > div > button:hover:after,
+nav > div > button[aria-expanded='true']:after {
+  width: 100%;
+}
+.dropWrap {
+  position: relative;
+}
+.dropdown {
+  position: absolute;
+  top: 100%;
+  left: -25px;
+  width: 262px;
+  background: white;
+  padding: 10px 24px 18px;
+  box-shadow: 0 24px 42px #0002;
+  animation: appear 0.2s;
+}
+.dropdown a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 0;
+}
+.dropdown a:first-child {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 5px;
+}
+.dropdown a:hover {
+  color: #757575;
+}
+.icons {
+  justify-self: end;
+  gap: clamp(14px, 1.55vw, 33px);
+}
+.icon {
+  position: relative;
+  justify-content: center;
+  width: 25px;
+  height: 38px;
+}
+.icon svg {
+  width: 23px;
+  height: 23px;
+  stroke-width: 1.75;
+}
+.icon:hover {
+  color: #666;
+}
+.icon.bag {
+  margin-right: 6px;
+}
+.bag b,
+.icon i {
+  position: absolute;
+  border-radius: 50%;
+  right: -8px;
+  top: 0;
+  min-width: 17px;
+  height: 17px;
+  padding: 0 3px;
+  display: grid;
+  place-items: center;
+  color: white;
+  background: var(--ink);
+  font-size: 10px;
+  line-height: 1;
+  font-style: normal;
+  font-weight: 620;
+}
+.icon i {
+  width: 8px;
+  height: 8px;
+  min-width: 0;
+  right: -1px;
+  top: 5px;
+  background: var(--accent);
+}
+.mobile {
+  display: none;
+}
+@media (min-width: 901px) and (max-width: 1030px) {
+  nav {
+    gap: 18px;
+    font-size: 13px;
+  }
+  .icons {
+    gap: 12px;
+  }
+}

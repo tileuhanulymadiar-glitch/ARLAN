@@ -1,0 +1,101 @@
+@media screen {
+  :root[data-theme='dark'] {
+    color-scheme: dark;
+    --ink: #f4f7fc;
+    --snow: #192838;
+    --ice: #22394c;
+    --ash: #263a4d;
+    --line: #42566b;
+    --dim: #bdcbdb;
+    --accent: #ff764d;
+    --panel: #142333;
+  }
+  [data-theme='dark'] body {
+    background:
+      radial-gradient(ellipse at top right, #1a3248, transparent 68%),
+      #0c1520 fixed;
+  }
+  [data-theme='dark']
+    :is(
+      header,
+      .dropdown,
+      dialog,
+      .filterSet,
+      .invoice,
+      .notice,
+      .close,
+      .promo,
+      .applied,
+      .sizeFilter span,
+      .btn.light,
+      .sizeFilter label span,
+      .limitFilter input,
+      .shoeGuide input
+    ) {
+    background: var(--panel);
+    color: var(--ink);
+  }
+  [data-theme='dark'] .dropdown a:hover {
+    color: var(--accent);
+  }
+  [data-theme='dark'] .hero + .new::before {
+    opacity: 0.18;
+  }
+  [data-theme='dark'] :is(.top, .links, .blank) .logo {
+    filter: brightness(0) invert(1);
+  }
+  [data-theme='dark']
+    :is(
+      .btn:not(.light),
+      .bag b,
+      .filterButton.on,
+      .sizes button[aria-pressed='true'],
+      .sizeFilter label input:checked + span,
+      .toast
+    ) {
+    background: #edf5fa;
+    color: #102234;
+  }
+  [data-theme='dark']
+    :is(.btn:hover, .sizes button:hover, .sizeFilter label:hover span) {
+    background: #cddfec;
+    color: #102234;
+  }
+  [data-theme='dark'] :is(.choice:has(:checked), .sort:hover, .filterButton:not(.on):hover) {
+    background: #26394c;
+  }
+  [data-theme='dark'] :is(.description, details p),
+  [data-theme='dark'] :is(input, textarea)::placeholder {
+    color: var(--dim);
+  }
+  [data-theme='dark'] :is(.error, .theme:hover, .language:hover, .icon:hover) {
+    color: #ff906f;
+  }
+  [data-theme='dark'] input {
+    accent-color: var(--accent);
+  }
+  [data-theme='dark'] .paint circle {
+    stroke: #fff;
+    stroke-opacity: 0.32;
+  }
+  [data-theme='dark'] .applied {
+    color: #81e0b7;
+  }
+  [data-theme='dark'] :is(.photo, .expand, .mainPhoto, .lineImage, .hero, .videoTile) {
+    --ink: #102234;
+    --snow: #f5f8fb;
+    --ash: #eef3f7;
+  }
+  [data-theme='dark'] :is(.photo, .expand, .mainPhoto, .lineImage) {
+    color: #102234;
+  }
+  [data-theme='dark'] .photo .like:hover {
+    color: #96390e;
+  }
+  [data-theme='dark'] .invoice > img {
+    filter: brightness(0) invert(1);
+  }
+  [data-theme='dark'] footer {
+    background: #080f18;
+  }
+}

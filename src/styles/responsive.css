@@ -1,0 +1,625 @@
+@media (hover: none), (max-width: 800px) {
+  .photo button.quick {
+    opacity: 1;
+    transform: none;
+    inset: auto 10px 10px auto;
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: #fffc;
+  }
+  .quick > span {
+    display: none;
+  }
+}
+@media (max-width: 1100px) {
+  :root {
+    --pad: 3.6vw;
+    --bar: 72px;
+  }
+  .hero {
+    height: 470px;
+  }
+  .hero h1 {
+    font-size: 83px;
+    margin-block: 17px 30px;
+  }
+  .scene {
+    object-position: 59% 50%;
+  }
+  .logo {
+    width: 140px;
+  }
+  .caption {
+    font-size: 14px;
+    flex-direction: column;
+    gap: 3px;
+  }
+  .card .sub {
+    font-size: 12px;
+  }
+  .detailGrid {
+    gap: 4vw;
+  }
+  .productInfo {
+    padding: 5px 0 30px;
+  }
+  .bill {
+    padding: 24px;
+  }
+  .columns {
+    gap: 4vw;
+  }
+  .lineItem {
+    grid-template-columns: 103px 1fr auto;
+    gap: 17px;
+  }
+  .lineEnd {
+    padding: 3px 0;
+  }
+}
+@media (max-width: 900px) {
+  .top {
+    display: flex;
+    gap: 19px;
+  }
+  .top .mobile {
+    display: flex;
+  }
+  .icons {
+    margin-left: auto;
+    gap: 18px;
+  }
+  nav {
+    display: none;
+  }
+  .products {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .new .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .detailGrid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+  .color {
+    margin: 14px 0 22px;
+  }
+  .sizes {
+    gap: 6px;
+  }
+  .sizes button {
+    min-width: 42px;
+  }
+  .foot {
+    grid-template-columns: 1fr 1fr;
+  }
+  .columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .checkout .columns {
+    gap: 33px;
+  }
+  .bill {
+    position: static;
+  }
+  .order {
+    gap: 18px;
+  }
+  .hero {
+    height: 450px;
+  }
+  .hero h1 {
+    font-size: 74px;
+    margin-block: 20px 27px;
+  }
+  .scene {
+    object-position: 69% 50%;
+  }
+  .heroText {
+    margin-left: 0;
+  }
+  .pager {
+    left: var(--pad);
+  }
+  .track {
+    gap: 10px;
+  }
+  .white {
+    min-height: 47px;
+  }
+  .videoTile span {
+    font-size: 9px;
+  }
+  .videoTile button {
+    width: 30px;
+    height: 30px;
+  }
+  dialog.quick .dialogBody {
+    padding: 38px 22px 22px;
+  }
+  .productInfo h1,
+  dialog.quick h1 {
+    font-size: 31px;
+  }
+  .productInfo .btn {
+    gap: 10px;
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 700px) {
+  :root {
+    --pad: 5vw;
+    --bar: 63px;
+  }
+  body {
+    font-size: 14px;
+  }
+  .page {
+    padding-top: 32px;
+    padding-bottom: 58px;
+  }
+  .top {
+    gap: 14px;
+  }
+  .logo {
+    width: 126px;
+  }
+  .account {
+    display: none;
+  }
+  .icons {
+    gap: 14px;
+  }
+  .icon {
+    width: 23px;
+  }
+  .icon svg {
+    width: 21px;
+    height: 21px;
+  }
+  .mobile svg {
+    width: 23px;
+    height: 23px;
+  }
+  .bag b {
+    top: 2px;
+    min-width: 15px;
+    height: 15px;
+    font-size: 9px;
+    right: -6px;
+  }
+  .hero {
+    height: clamp(495px, 128vw, 615px);
+  }
+  .scene {
+    object-position: 78% 50%;
+  }
+  .scene.campaign0 {
+    object-position: 60% 14%;
+  }
+  .hero:after {
+    background:
+      linear-gradient(0deg, #05090de0, rgba(6, 11, 16, 0.62) 27%, transparent 64%),
+      linear-gradient(90deg, #0c172245, transparent 64%);
+  }
+  .heroInside {
+    align-items: flex-end;
+    padding-bottom: 84px;
+  }
+  .hero h1 {
+    font-size: clamp(54px, 13.2vw, 79px);
+    margin: 16px 0 19px;
+    line-height: 1.045;
+  }
+  .kicker {
+    font-size: 10px;
+    gap: 9px;
+    letter-spacing: 0.105em;
+  }
+  .kicker:before {
+    width: 7px;
+    height: 7px;
+  }
+  .white {
+    min-height: 44px;
+    font-size: 13px;
+    gap: 18px;
+    padding-inline: 16px;
+  }
+  .white svg {
+    width: 18px;
+  }
+  .pager {
+    bottom: 21px;
+  }
+  .track {
+    font-size: 11px;
+    gap: 10px;
+  }
+  .track button {
+    width: 26px;
+  }
+  .arrows {
+    gap: 9px;
+  }
+  .arrows button {
+    width: 36px;
+    height: 36px;
+  }
+  .arrows svg {
+    width: 18px;
+  }
+  .section {
+    padding-block: 31px 43px;
+  }
+  .sectionHead,
+  .section > h2 {
+    margin-bottom: 19px;
+  }
+  .sectionHead .more {
+    gap: 6px;
+    margin: 0;
+  }
+  .more,
+  .under,
+  .back {
+    font-size: 13px;
+  }
+  .more svg {
+    width: 16px;
+  }
+  h1 {
+    font-size: 37px;
+  }
+  h2 {
+    font-size: 30px;
+  }
+  .products {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 25px 11px;
+  }
+  .photo {
+    aspect-ratio: 1/1.24;
+  }
+  .badge {
+    left: 9px;
+    top: 10px;
+    font-size: 8px;
+    padding: 4px 6px;
+  }
+  .photo .like {
+    right: 2px;
+    top: 1px;
+    width: 35px;
+  }
+  .photo .like svg {
+    width: 18px;
+    height: 18px;
+  }
+  .caption {
+    font-size: 13px;
+    margin-top: 11px;
+  }
+  .card .sub {
+    font-size: 11px;
+    margin-top: 3px;
+  }
+  .photo button.quick {
+    width: 30px;
+    height: 30px;
+    bottom: 7px;
+    right: 7px;
+  }
+  .photo .quick svg {
+    width: 16px;
+  }
+  .features {
+    grid-template-columns: 1fr;
+    gap: 13px;
+    padding-bottom: 40px;
+  }
+  .features svg {
+    width: 23px;
+  }
+  .tools {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 10px;
+    margin: 24px 0 16px;
+  }
+  .tools .searchBox {
+    grid-area: 1/1/2/3;
+    width: 100%;
+  }
+  .sort,
+  .filterButton {
+    font-size: 13px;
+    gap: 7px;
+    padding-inline: 12px;
+    height: 43px;
+  }
+  .sort {
+    margin: 0;
+    justify-content: center;
+  }
+  .sort select {
+    width: 100%;
+  }
+  .sort svg:first-child {
+    display: none;
+  }
+  .filterSet {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+    padding: 17px;
+    font-size: 13px;
+  }
+  .filterSet label {
+    line-height: 1.25;
+    min-height: 34px;
+  }
+  .filterSet input {
+    flex: none;
+  }
+  .filterSet > div {
+    grid-column: 1/-1;
+    display: flex;
+    gap: 16px;
+  }
+  .filterSet .btn {
+    min-height: 43px;
+    font-size: 13px;
+    padding: 0 13px;
+  }
+  .crumb {
+    font-size: 11px;
+    margin: 19px 0;
+    word-spacing: 2px;
+  }
+  .detailGrid {
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+  .detailGrid .productInfo {
+    position: static;
+    width: 100%;
+    padding: 0;
+  }
+  .gallery {
+    width: 100%;
+    gap: 9px;
+  }
+  .thumbs,
+  .pair {
+    gap: 8px;
+  }
+  .thumbs {
+    max-width: 400px;
+  }
+  .productInfo h1 {
+    font-size: 35px;
+    margin-bottom: 14px;
+  }
+  .productInfo .price {
+    font-size: 20px;
+  }
+  .videoTile span {
+    font-size: 9px;
+    letter-spacing: 0.06em;
+  }
+  .sizes button {
+    flex: 1;
+  }
+  .description,
+  details p {
+    font-size: 14px;
+  }
+  .dialogBody {
+    padding: 30px 20px;
+  }
+  dialog.quick {
+    max-width: 96vw;
+  }
+  dialog.quick .dialogBody {
+    display: block;
+    padding: 12px 15px 25px;
+  }
+  dialog.quick .gallery {
+    max-width: min(100%, 36svh);
+    margin: auto;
+  }
+  dialog.quick .productInfo {
+    padding: 18px 0 0;
+  }
+  dialog.quick .mini {
+    display: none;
+  }
+  dialog.quick h1 {
+    font-size: 26px;
+    margin: 5px 0 10px;
+  }
+  dialog.quick .price {
+    font-size: 18px;
+  }
+  dialog.quick .color {
+    margin: 12px 0 18px;
+  }
+  dialog.quick .buy {
+    margin: 12px 0;
+  }
+  .toast {
+    font-size: 12px;
+    gap: 7px;
+    padding: 14px;
+  }
+  .toast a {
+    margin-left: 3px;
+  }
+  .lineItem {
+    grid-template-columns: 22% 1fr auto;
+    gap: 11px;
+    font-size: 13px;
+    padding-block: 15px;
+  }
+  .lineImage {
+    padding: 2px;
+  }
+  .lineEnd {
+    padding: 1px 0;
+  }
+  .lineName {
+    font-size: 14px;
+  }
+  .lineItem .sub {
+    font-size: 11px;
+  }
+  .quantity {
+    height: 32px;
+    width: 96px;
+    margin-top: 10px;
+  }
+  .quantity button {
+    width: 30px;
+  }
+  .bill {
+    padding: 21px 17px;
+  }
+  .bill h2 {
+    font-size: 27px;
+  }
+  .summary p:last-child {
+    font-size: 18px;
+  }
+  .twoFields {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+  .choice,
+  .notice {
+    font-size: 13px;
+    padding: 13px;
+    gap: 10px;
+  }
+  .choice b {
+    font-size: 12px;
+  }
+  .order {
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+  }
+  .order h3 {
+    font-size: 17px;
+  }
+  .invoicePage > .between {
+    flex-direction: column;
+    gap: 14px;
+    align-items: start;
+  }
+  .invoice {
+    padding: 15px;
+    font-size: 13px;
+  }
+  .invoice h2 {
+    font-size: 21px;
+  }
+  .invoice .hint,
+  .invoice .summary span {
+    font-size: 12px;
+  }
+  .requisites {
+    grid-template-columns: 1fr;
+    gap: 5px;
+    margin: 22px 0;
+  }
+  .invoicePage .actions {
+    gap: 7px;
+  }
+  .invoicePage .btn {
+    padding: 0 12px;
+    font-size: 12px;
+    min-height: 45px;
+    gap: 5px;
+    flex: auto;
+  }
+  .invoice td,
+  .invoice th {
+    font-size: 11px;
+    padding: 9px 3px;
+  }
+  .reading {
+    font-size: 15px;
+    padding-top: 35px;
+  }
+  .look .between {
+    margin: 17px 0 36px;
+    align-items: start;
+    flex-direction: column;
+    gap: 11px;
+  }
+  .look img {
+    height: 70vw;
+    object-fit: cover;
+    object-position: 77%;
+  }
+  .foot {
+    padding: 37px var(--pad);
+    gap: 30px 15px;
+    font-size: 13px;
+    grid-template-columns: 0.92fr 1.08fr;
+  }
+  .foot .logo {
+    width: 125px;
+  }
+  .foot > div {
+    gap: 11px;
+  }
+  .foot small {
+    font-size: 11px;
+  }
+}
+@media (max-width: 380px) {
+  .icons {
+    gap: 10px;
+  }
+  .top {
+    gap: 9px;
+  }
+  .logo {
+    width: 111px;
+  }
+  .hero h1 {
+    font-size: 50px;
+  }
+  .hero {
+    height: 470px;
+  }
+  .sizes button {
+    min-width: 37px;
+    font-size: 12px;
+    padding-inline: 6px;
+  }
+  .videoTile span {
+    font-size: 8px;
+  }
+  .filterSet {
+    padding: 11px;
+    gap: 15px 9px;
+  }
+  .sort {
+    padding-inline: 6px;
+  }
+  .bill .result,
+  .result {
+    gap: 9px;
+    font-size: 13px;
+  }
+  .foot {
+    font-size: 12px;
+  }
+  h1 {
+    font-size: 34px;
+  }
+}

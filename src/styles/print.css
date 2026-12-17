@@ -1,0 +1,52 @@
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *:before,
+  *:after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+@media print {
+  @page {
+    margin: 15mm;
+    size: A4;
+  }
+  body {
+    background: white;
+    font: 11pt/1.4 Arial;
+    color: #000;
+  }
+  header,
+  footer,
+  .invoicePage > :not(.invoice),
+  .alerts {
+    display: none !important;
+  }
+  .invoicePage,
+  .invoice,
+  body > .invoice {
+    border: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    max-width: none;
+  }
+  .invoice h2 {
+    font-size: 19pt;
+  }
+  .requisites {
+    grid-template-columns: 1fr 1fr;
+  }
+  tr,
+  .requisites,
+  .summary {
+    break-inside: avoid;
+  }
+  .invoice td,
+  .invoice th {
+    font-size: 10pt;
+  }
+  .invoice .summary {
+    page-break-inside: avoid;
+  }
+}

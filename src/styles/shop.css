@@ -1,0 +1,242 @@
+/* Язык и тема в прежней шапке */
+.top {
+  grid-template-columns: minmax(max-content, 1fr) max-content minmax(max-content, 1fr);
+}
+.top nav {
+  white-space: nowrap;
+}
+.settings,
+.language,
+.colorOptions,
+.toneLine {
+  display: flex;
+  align-items: center;
+}
+.theme:hover,
+.language:hover {
+  color: #b83e1d;
+}
+.settings {
+  gap: 15px;
+}
+.language {
+  position: relative;
+  gap: 2px;
+  font-weight: 600;
+  font-size: 13px;
+  height: 38px;
+}
+.language select {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  width: 100%;
+}
+.language:focus-within {
+  outline: 2px solid #3886c8;
+}
+.theme svg {
+  width: 21px;
+  height: 21px;
+}
+
+@media (min-width: 901px) and (max-width: 1160px) {
+  .top {
+    gap: 14px;
+  }
+  .top nav {
+    gap: clamp(13px, 1.7vw, 19px);
+    font-size: 13px;
+  }
+  .icons,
+  .settings {
+    gap: 12px;
+  }
+}
+@media (min-width: 901px) and (max-width: 980px) {
+  .top {
+    gap: 10px;
+  }
+  .top .logo {
+    width: 126px;
+  }
+  .top nav {
+    gap: 13px;
+  }
+  .icons,
+  .settings {
+    gap: 10px;
+  }
+}
+@media (max-width: 700px) {
+  .top {
+    gap: 12px;
+  }
+  .top .logo {
+    width: clamp(88px, 28vw, 126px);
+  }
+  .icons,
+  .settings {
+    gap: clamp(9px, 3vw, 14px);
+  }
+}
+@media (max-width: 380px) {
+  .top,
+  .icons,
+  .settings {
+    gap: 8px;
+  }
+  .top .icon {
+    width: 20px;
+  }
+  .language {
+    font-size: 12px;
+  }
+  .theme svg {
+    width: 19px;
+  }
+}
+
+/* Образцы цветов на карточках и в фильтрах */
+.toneLine {
+  gap: 9px;
+  font-size: 14px;
+}
+.toneLine span,
+.colorOptions span {
+  color: var(--dim);
+}
+.toneLine {
+  margin: 20px 0 10px;
+}
+.colorOptions {
+  margin: 0 0 24px;
+  gap: 6px;
+}
+.colorOptions button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border: 1.6px solid transparent;
+  border-radius: 50%;
+  transition: border-color 0.2s;
+}
+.colorOptions button:hover {
+  border-color: var(--dim);
+}
+.colorOptions button[aria-pressed='true'] {
+  border-color: var(--ink);
+}
+.colorOptions button svg {
+  width: 30px;
+  height: 30px;
+}
+.colorOptions.compact {
+  gap: 2px;
+  margin: 5px 0 0 -2px;
+  flex-wrap: wrap;
+}
+.compact button {
+  width: 28px;
+  height: 28px;
+}
+.compact button svg {
+  width: 20px;
+  height: 20px;
+}
+.compact span {
+  margin-left: 6px;
+  font-size: 12px;
+}
+.thumbs.duo {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 38%;
+}
+.otherFit {
+  display: grid;
+  gap: 10px;
+  color: var(--dim);
+  font-size: 14px;
+}
+.otherFit .videoTile {
+  max-width: 360px;
+}
+
+.filterSet .paint {
+  width: 17px;
+  height: 17px;
+}
+.filterSet .colorFilter > div {
+  max-height: 212px;
+  overflow: auto;
+  scrollbar-width: thin;
+  scrollbar-color: var(--line) transparent;
+}
+.filterSet .colorFilter {
+  width: 197px;
+}
+.filterSet .colorFilter label {
+  gap: 7px;
+}
+.filterSet .colorFilter input {
+  flex-shrink: 0;
+}
+.catalogHead {
+  flex-wrap: wrap;
+}
+@media (max-width: 1100px) {
+  .compact span {
+    flex-basis: 100%;
+    margin-left: 3px;
+    margin-top: 2px;
+  }
+  .compact button {
+    height: 30px;
+    width: 30px;
+  }
+}
+@media (max-width: 700px) {
+  .colorOptions.compact button {
+    height: 32px;
+    width: 32px;
+  }
+  .colorOptions.compact span {
+    font-size: 11px;
+  }
+  .filterSet .colorFilter {
+    grid-column: 1/-1;
+    width: auto;
+  }
+  .filterSet .colorFilter > div {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 10px;
+  }
+  .filterSet .limitFilter {
+    grid-column: auto;
+    width: auto;
+  }
+  .filterSet .colorFilter label {
+    gap: 5px;
+  }
+  .filterSet .colorFilter label span {
+    overflow-wrap: anywhere;
+  }
+  .filterSet .sizeFilter label:has(input[value='OS']) {
+    grid-column: span 3;
+  }
+  .filterSet .sizeFilter > div {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .filterSet > div {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .filterSet .btn {
+    min-width: 120px;
+  }
+  .catalogHead h1 {
+    overflow-wrap: anywhere;
+  }
+}

@@ -1,0 +1,39 @@
+footer {
+  background: #101f2f;
+  color: white;
+}
+.foot {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1.2fr 1fr;
+  gap: 35px;
+  padding-block: 65px;
+  font-size: 14px;
+  color: #c1cfdb;
+}
+.foot .logo {
+  filter: invert(1);
+  width: 160px;
+  margin-bottom: 14px;
+}
+.foot > div {
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  gap: 13px;
+}
+.foot strong {
+  color: white;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.foot a:hover {
+  color: white;
+}
+.foot small {
+  font-size: 12px;
+  line-height: 1.6;
+}
+.foot p {
+  font-size: 13px;
+  line-height: 1.9;
+}

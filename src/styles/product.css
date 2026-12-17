@@ -1,0 +1,274 @@
+/* Product and quick view */
+.crumb {
+  font-size: 13px;
+  line-height: 1.7;
+  margin: 30px 0;
+  color: var(--dim);
+  word-spacing: 5px;
+}
+.crumb a {
+  word-spacing: 0;
+}
+.crumb a:hover {
+  color: var(--ink);
+}
+.detailGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.11fr) minmax(0, 1fr);
+  gap: 6vw;
+  max-width: 1450px;
+  margin: auto;
+}
+.productInfo {
+  padding: 18px 4vw 40px 0;
+  align-self: start;
+  min-width: 0;
+}
+.detailGrid .productInfo {
+  position: sticky;
+  top: 12px;
+}
+.productInfo h1 {
+  font-size: clamp(34px, 3.35vw, 60px);
+  margin: 12px 0 21px;
+  overflow-wrap: anywhere;
+}
+.productInfo .mini {
+  color: var(--dim);
+  font-size: 11px;
+}
+.price {
+  font-size: 22px;
+  letter-spacing: -0.04em;
+  font-weight: 570;
+}
+.guideBtn {
+  font-size: 13px;
+}
+.guide {
+  padding: 22px 0 6px;
+}
+.guide h3 {
+  font-size: 18px;
+}
+.guide p {
+  font-size: 14px;
+  margin: 12px 0;
+}
+.sizes {
+  gap: 8px;
+  margin: 15px 0 22px;
+  flex-wrap: wrap;
+}
+.sizes button {
+  min-width: 49px;
+  height: 44px;
+  border: 1px solid #adbfce;
+  font-size: 14px;
+  font-weight: 540;
+  padding-inline: 10px;
+}
+.sizes button:hover {
+  border-color: var(--ink);
+}
+.sizes button[aria-pressed='true'] {
+  background: var(--ink);
+  color: white;
+  border-color: var(--ink);
+}
+.buy {
+  gap: 10px;
+  margin: 16px 0 22px;
+}
+.buy .like {
+  width: 55px;
+  height: 55px;
+  border: 1px solid #bbb;
+  border-radius: 2px;
+}
+.buy .btn {
+  height: 55px;
+  flex: 1;
+}
+.description,
+details p {
+  margin: 22px 0 30px;
+  color: #3b4e60;
+  font-size: 15px;
+  line-height: 1.75;
+}
+details {
+  border-block: 1px solid var(--line);
+}
+details + details {
+  border-top: 0;
+}
+summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  list-style: none;
+  font-weight: 560;
+  padding-block: 19px;
+}
+summary::-webkit-details-marker {
+  display: none;
+}
+summary svg {
+  width: 17px;
+}
+details[open] summary svg {
+  transform: rotate(45deg);
+}
+details p {
+  margin-top: 0;
+}
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr;
+  align-content: start;
+  gap: 14px;
+  min-width: 0;
+}
+.mainPhoto,
+.expand,
+.videoTile {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--snow);
+  overflow: hidden;
+}
+.expand {
+  cursor: zoom-in;
+}
+.expand img {
+  animation: appear 0.23s;
+  width: 100%;
+}
+.expand img.flat {
+  width: 90%;
+}
+.expand svg {
+  position: absolute;
+  bottom: 18px;
+  right: 18px;
+}
+.mainPhoto > button:not(.expand) {
+  position: absolute;
+  left: 14px;
+  top: calc(50% - 19px);
+  width: 38px;
+  height: 38px;
+  background: #fffd;
+  border: 0;
+}
+.mainPhoto > button.next:not(.expand) {
+  left: auto;
+  right: 14px;
+}
+.mainPhoto > button:not(.expand) svg {
+  width: 19px;
+}
+.thumbs,
+.pair {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+}
+.thumbs button {
+  padding: 2px;
+  border: 1px solid transparent;
+}
+.thumbs button[aria-pressed='true'] {
+  border-color: var(--ink);
+}
+.thumbs img,
+.pair img,
+.videoTile video,
+.zoom img {
+  width: 100%;
+}
+.pair {
+  grid-template-columns: 1fr 1fr;
+}
+.videoTile > div {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 4%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: linear-gradient(transparent, #0008);
+}
+.videoTile button {
+  width: 36px;
+  height: 36px;
+}
+
+.shoeGuide {
+  padding: 18px;
+  margin: 14px 0 18px;
+  background: var(--snow);
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.shoeGuide > p {
+  margin: 0 0 16px;
+  line-height: 1.55;
+}
+.shoeGuide label {
+  display: grid;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 550;
+}
+.shoeGuide input,
+.filterSet .limitFilter input {
+  width: 100%;
+  min-width: 0;
+  height: 44px;
+  font-weight: 450;
+  font-size: 16px;
+  padding-inline: 12px;
+  cursor: text;
+  background: #fff;
+  border: 1px solid var(--line);
+}
+.shoeGuide details {
+  border: 0;
+  font-size: 14px;
+}
+.shoeGuide summary {
+  padding: 14px 0;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.shoeGuide table {
+  margin: 0 0 10px;
+  font-size: 14px;
+  width: 100%;
+}
+.shoeGuide th,
+.shoeGuide td {
+  padding: 7px 9px;
+}
+.shoeGuide .recommended {
+  background: var(--ice);
+  font-weight: 700;
+}
+.shoeGuide .hint {
+  display: block;
+  font-size: 12px;
+}
+.sizeResult .btn {
+  min-height: 43px;
+  margin-top: 10px;
+}
+.sizeResult p {
+  line-height: 1.5;
+}
+.sizeResult .under {
+  margin-top: 4px;
+}

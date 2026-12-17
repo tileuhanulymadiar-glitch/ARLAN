@@ -1,0 +1,211 @@
+/* Browse */
+.tools,
+.filterButton,
+.searchBox,
+.sort,
+.filterSet,
+.filterSet label,
+.chips,
+.chips button {
+  display: flex;
+  align-items: center;
+}
+.tools {
+  margin: 30px 0 27px;
+  gap: 14px;
+  font-size: 14px;
+}
+.filterButton,
+.sort,
+.searchBox,
+.chips button {
+  border: 1px solid var(--line);
+  gap: 10px;
+  padding: 0 17px;
+  height: 48px;
+  border-radius: 2px;
+}
+.filterButton,
+.sort,
+.chips {
+  font-weight: 520;
+}
+.filterButton:hover,
+.sort:hover,
+.searchBox:focus-within,
+.chips button:hover {
+  border-color: var(--ink);
+}
+.filterButton.on {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: white;
+}
+.searchBox {
+  width: min(34vw, 420px);
+}
+.searchBox input {
+  flex: 1;
+  outline: 0;
+}
+.sort {
+  margin-left: auto;
+  position: relative;
+  padding: 0 15px;
+  gap: 6px;
+}
+.sort select {
+  appearance: none;
+  padding: 8px 24px 8px 2px;
+}
+.sort svg:last-child {
+  position: absolute;
+  right: 13px;
+  pointer-events: none;
+}
+.filterSet {
+  padding: 26px;
+  background: #f4f8fc;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 24px;
+  gap: 24px;
+  font-size: 14px;
+  flex-wrap: wrap;
+}
+.filterSet legend {
+  font-size: 16px;
+  margin-bottom: 10px;
+}
+.filterSet label {
+  cursor: pointer;
+  gap: 9px;
+  padding: 5px 0;
+}
+.filterSet input,
+.choice input {
+  width: 17px;
+  height: 17px;
+  cursor: pointer;
+}
+.filterSet > div {
+  text-align: center;
+  display: grid;
+  gap: 18px;
+  justify-items: center;
+}
+.chips {
+  gap: 9px;
+  flex-wrap: wrap;
+  margin: 0 0 24px;
+}
+.chips button {
+  font-size: 13px;
+  height: 34px;
+  padding: 0 11px;
+}
+.chips button:last-child {
+  border-color: transparent;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.result {
+  gap: 16px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  font-size: 14px;
+  font-weight: 560;
+}
+.result:hover {
+  opacity: 0.82;
+}
+.result > :last-child {
+  margin-left: auto;
+}
+dialog.search .searchBox {
+  width: 100%;
+  margin: 28px 0 16px;
+}
+dialog.search .btn {
+  margin-top: 30px;
+}
+.links {
+  display: grid;
+  gap: 20px;
+  font-weight: 560;
+  font-size: 17px;
+}
+.links .sublink {
+  font-weight: 460;
+  font-size: 14px;
+  padding-left: 15px;
+}
+.links a {
+  justify-content: space-between;
+}
+.links .logo {
+  margin-bottom: 14px;
+}
+
+.filterSet .limitFilter {
+  width: 145px;
+  max-width: 100%;
+  min-width: 0;
+}
+.filterSet .sizeFilter {
+  width: 178px;
+  max-width: 100%;
+  min-width: 0;
+}
+.sizeFilter > div {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+.sizeFilter label {
+  position: relative;
+  padding: 0;
+}
+.sizeFilter label input {
+  position: absolute;
+  opacity: 0;
+  width: 100%;
+  height: 100%;
+  inset: 0;
+}
+.sizeFilter span {
+  display: grid;
+  place-items: center;
+  background: white;
+  width: 100%;
+  height: 36px;
+  font-size: 13px;
+  border: 1px solid var(--line);
+}
+.sizeFilter input:focus-visible + span {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+.sizeFilter input:checked + span {
+  border-color: var(--ink);
+  background: var(--ink);
+  color: #fff;
+}
+.sizeFilter label:hover span {
+  border-color: var(--ink);
+}
+.sizeFilter label:has(input[value='OS']) {
+  grid-column: span 2;
+}
+@media (max-width: 700px) {
+  .filterSet .sizeFilter {
+    width: 100%;
+  }
+  .sizeFilter > div {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .filterSet .limitFilter {
+    width: auto;
+    grid-column: 1/-1;
+  }
+}

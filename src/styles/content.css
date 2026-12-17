@@ -1,0 +1,30 @@
+/* Editorial pages */
+.look article {
+  margin-bottom: 5vw;
+}
+.look img {
+  width: 100%;
+}
+.look .between {
+  margin: 24px 0;
+}
+.reading {
+  max-width: 830px;
+  margin: 0 auto;
+  padding-block: 4vw 7vw;
+  font-size: 17px;
+  line-height: 1.7;
+}
+main.reading {
+  max-width: 960px;
+}
+.reading h2,
+.reading h3 {
+  margin: 32px 0 12px;
+}
+.reading p {
+  margin-bottom: 20px;
+}
+.reading .btn {
+  margin-top: 15px;
+}
